@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio - Manuelvic De La Cruz</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-white font-sans">
+
+  <header class="flex justify-between items-center p-6 bg-gray-800 sticky top-0 z-50">
+    <div class="text-xl font-bold">🚀 Manuelvic De La cruz</div>
+    <nav class="hidden md:flex space-x-6">
+      <a href="#sobre-mi" class="hover:text-green-400 font-semibold">Sobre mí</a>
+      <a href="#habilidades" class="hover:text-green-400 font-semibold">Habilidades</a>
+      <a href="#proyectos" class="hover:text-green-400 font-semibold">Proyectos</a>
+      <a href="#contacto" class="hover:text-green-400 font-semibold">Contacto</a>
+    </nav>
+  </header>
+
+  <section id="hero" class="relative bg-cover bg-center h-screen flex items-center justify-center" style="background-image: url('portfolio.jpg')">
+    <div class="bg-black bg-opacity-50 p-10 rounded-xl text-center">
+      <h1 class="text-4xl md:text-6xl font-bold mb-4">Hola, soy <span class="text-green-400">Manuelvic De La Cruz</span></h1>
+      <p class="text-gray-300 mb-6">Desarrollador Full Stack creando aplicaciones web modernas y responsivas 🚀</p>
+      <a href="#proyectos" class="bg-green-400 text-black px-6 py-3 rounded-lg font-bold hover:bg-green-500 transition">Ver Proyectos</a>
+    </div>
+  </section>
+
+  <section id="sobre-mi" class="py-20 px-4 text-center max-w-3xl mx-auto">
+    <h2 class="text-3xl font-bold mb-6">Sobre mí</h2>
+    <p class="text-gray-300 text-lg">Soy un desarrollador jr web con experiencia en tecnologías como HTML, CSS, JavaScript, React y Node.js. Me apasiona crear aplicaciones web que sean tanto funcionales como estéticamente atractivas.</p>
+  </section>
+
+ <section id="habilidades" class="py-20 bg-gray-800 text-center">
+  <h2 class="text-3xl font-bold mb-10">Habilidades</h2>
+  <div class="flex flex-wrap justify-center gap-6 items-center">
+    <div class="w-20 h-20">
+      <img src="https://cdn.pixabay.com/photo/2017/08/05/11/16/logo-2582748_1280.png" alt="HTML" class="w-full h-full object-contain">
+    </div>
+        <div class="w-20 h-20">
+      <img src="https://img.icons8.com/?size=512&id=21278&format=png" alt="CSS3" class="w-full h-full object-contain">
+    </div>
+    <div class="w-22 h-20">
+      <img src="https://static.vecteezy.com/system/resources/previews/027/127/560/non_2x/javascript-logo-javascript-icon-transparent-free-png.png" alt="JavaScript" class="w-full h-full object-contain">
+    </div>
+    <div class="w-20 h-20">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Tailwind_CSS_Logo.svg/2560px-Tailwind_CSS_Logo.svg.png" alt="TailwindCSS" class="w-full h-full object-contain">
+    </div>
+    <div class="w-20 h-20">
+      <img src="https://logodix.com/logo/1764875.png" alt="Node.js" class="w-full h-full object-contain">
+    </div>
+    <div class="w-20 h-20">
+      <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="Git & GitHub" class="w-full h-full object-contain">
+    </div>
+  </div>
+</section>
+
+  <section id="proyectos" class="py-20 px-4 text-center max-w-6xl mx-auto">
+    <h2 class="text-3xl font-bold mb-10">Proyectos</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+      <div class="bg-gray-700 rounded-xl overflow-hidden shadow-lg hover:scale-105 transform transition">
+        <img src="proyecto1.jpg" alt="Proyecto 1" class="w-full h-48 object-cover">
+        <p class="p-4 text-gray-300 font-semibold">Sitio web para empresa de plomería</p>
+      </div>
+    
+      <div class="bg-gray-700 rounded-xl overflow-hidden shadow-lg hover:scale-105 transform transition">
+        <img src="proyecto2.jpg" alt="Proyecto 2" class="w-full h-48 object-cover">
+        <p class="p-4 text-gray-300 font-semibold">Aplicación de comercio electrónico</p>
+      </div>
+     
+      <div class="bg-gray-700 rounded-xl overflow-hidden shadow-lg hover:scale-105 transform transition">
+        <img src="proyecto3.jpg" alt="Proyecto 3" class="w-full h-48 object-cover">
+        <p class="p-4 text-gray-300 font-semibold">Página de portafolio personal</p>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="contacto" class="py-20 bg-gray-800 px-4">
+    <h2 class="text-3xl font-bold mb-10 text-center">Contacto</h2>
+    <form class="max-w-xl mx-auto flex flex-col gap-4">
+      <input type="text" placeholder="Tu Nombre" class="p-4 rounded-lg bg-gray-700 text-white border border-gray-600 focus:outline-none focus:ring-2 focus:ring-green-400">
+      <input type="email" placeholder="Tu Correo" class="p-4 rounded-lg bg-gray-700 text-white border border-gray-600 focus:outline-none focus:ring-2 focus:ring-green-400">
+      <textarea placeholder="Tu Mensaje" class="p-4 rounded-lg bg-gray-700 text-white border border-gray-600 focus:outline-none focus:ring-2 focus:ring-green-400"></textarea>
+      <button type="submit" class="bg-green-400 text-black font-bold px-6 py-3 rounded-lg hover:bg-green-500 transition">Enviar</button>
+    </form>
+  </section>
+
+  <footer class="bg-gray-900 py-6 text-center text-gray-400">
+    © 2025 Manuelvic De La Cruz. Todos los derechos reservados.
+  </footer>
+
+</body>
+</html>
+

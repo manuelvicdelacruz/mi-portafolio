@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio - Desarrollador Full Stack</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-dark text-light font-sans">
+
+  <header class="flex justify-between items-center p-6 bg-gradient-main">
+    <div class="font-bold text-xl">🚀 ReactDev</div>
+    <nav class="space-x-6 hidden md:flex">
+      <a href="#about" class="hover:text-highlight">Sobre mí</a>
+      <a href="#skills" class="hover:text-highlight">Habilidades</a>
+      <a href="#projects" class="hover:text-highlight">Proyectos</a>
+      <a href="#contact" class="hover:text-highlight">Contacto</a>
+    </nav>
+    <button class="bg-highlight text-dark px-4 py-2 rounded-lg font-bold">
+      Contactar
+    </button>
+  </header>
+
+  <section class="text-center py-20 bg-gradient-main">
+    <h1 class="text-4xl md:text-6xl font-bold">
+      Soy <span class="text-neonGreen">Manuelvic De La Cruz</span><br>
+      Desarrollador Full Stack
+    </h1>
+    <p class="mt-6 text-softGray">Construyendo aplicaciones web modernas, rápidas y responsivas 🚀</p>
+    <button class="mt-8 bg-highlight text-dark px-6 py-3 rounded-xl font-bold">
+      Mis Proyectos
+    </button>
+  </section>
+
+  <section id="about" class="py-16 text-center">
+    <h2 class="text-3xl font-bold mb-6">¿Quién soy?</h2>
+    <p class="max-w-2xl mx-auto text-softGray">
+      Soy un desarrollador web Full Stack especializado en ReactJS y WordPress. 
+      Apasionado por crear soluciones modernas y escalables.
+    </p>
+    <button class="mt-8 bg-highlight text-dark px-6 py-3 rounded-xl font-bold">
+      Ver Mis Proyectos
+    </button>
+  </section>
+
+  <section id="skills" class="py-16 bg-gradient-main text-center">
+    <h2 class="text-3xl font-bold mb-10">Mis Habilidades</h2>
+    <div class="flex justify-center gap-6 flex-wrap">
+      <div class="p-6 bg-deepBlue rounded-2xl shadow-lg">HTML</div>
+      <div class="p-6 bg-deepBlue rounded-2xl shadow-lg">CSS</div>
+      <div class="p-6 bg-deepBlue rounded-2xl shadow-lg">JavaScript</div>
+      <div class="p-6 bg-deepBlue rounded-2xl shadow-lg">React</div>
+    </div>
+    <p class="mt-8 text-highlight font-bold">4 años de experiencia</p>
+  </section>
+
+  <section id="projects" class="py-16 text-center">
+    <h2 class="text-3xl font-bold mb-10">Mis Proyectos</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+      <div class="bg-deepBlue rounded-xl overflow-hidden">
+        <img src="project1.jpg" alt="Proyecto 1">
+        <p class="p-4">Sitio web para empresa de plomería</p>
+      </div>
+      <div class="bg-deepBlue rounded-xl overflow-hidden">
+        <img src="project2.jpg" alt="Proyecto 2">
+        <p class="p-4">Aplicación de comercio electrónico</p>
+      </div>
+      <div class="bg-deepBlue rounded-xl overflow-hidden">
+        <img src="project3.jpg" alt="Proyecto 3">
+        <p class="p-4">Página de portafolio personal</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="py-16 text-center bg-gradient-main">
+    <h2 class="text-3xl font-bold mb-6">¡Hablemos!</h2>
+    <form class="max-w-xl mx-auto space-y-4">
+      <input type="text" placeholder="Tu Nombre" class="w-full p-4 rounded-lg bg-dark border border-softGray">
+      <input type="email" placeholder="Correo Electrónico" class="w-full p-4 rounded-lg bg-dark border border-softGray">
+      <textarea placeholder="Tu Mensaje" class="w-full p-4 rounded-lg bg-dark border border-softGray"></textarea>
+      <button type="submit" class="bg-highlight text-dark px-6 py-3 rounded-lg font-bold w-full">
+        Enviar
+      </button>
+    </form>
+  </section>
+
+  <footer class="text-center py-6 bg-dark text-softGray">
+    © 2025 Ferdous Ahmed. Todos los derechos reservados.
+  </footer>
+
+</body>
+</html>
